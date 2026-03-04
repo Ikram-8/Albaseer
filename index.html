@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Baseer Global | Ultra-Luxury Islamic Education & Shariah Consultancy</title>
+
+    <!-- Tailwind via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            DEFAULT: '#C5A059',
+                            light: '#D4B982',
+                            dark: '#9E7E42'
+                        },
+                        charcoal: '#121212',
+                        navy: '#0A1128'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="antialiased">
+
+    <!-- Live Ticker -->
+    <div class="ticker-wrap w-full z-50 relative">
+        <div class="ticker">
+            DAILY MESSAGE: "Seeking knowledge is an obligation upon every Muslim." • NEW COURSE: Detailed Fiqh
+            Masterclass Enrolling Now • ANNOUNCEMENT: Shariah Consultancy Slots Open for Corporate Clients
+        </div>
+    </div>
+
+    <!-- Sticky Header -->
+    <header id="main-header" class="fixed w-full top-[36px] z-40 glass transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <!-- Abstract Islamic Star / Minimalist Logo Graphic -->
+                        <div
+                            class="w-10 h-10 border-2 border-gold flex items-center justify-center transform group-hover:rotate-45 transition-transform duration-500">
+                            <div class="w-5 h-5 bg-gold transform rotate-45"></div>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-serif text-2xl font-bold tracking-widest text-white leading-none">AL
+                                BASEER</span>
+                            <span class="text-[0.6rem] tracking-[0.3em] text-gold uppercase mt-1">Global Academy</span>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html"
+                        class="text-gold text-sm font-medium tracking-wide border-b border-gold pb-1">Home</a>
+
+                    <!-- Courses Dropdown -->
+                    <div class="relative group">
+                        <a href="courses.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Courses
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <!-- Dropdown Menu -->
+                        <div
+                            class="absolute left-0 mt-2 w-56 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Nazra
+                                    & Hifz</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Tafseer</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Hadith</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Seerat</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Fiqh
+                                    Masterclass</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shariah Advisory Dropdown -->
+                    <div class="relative group">
+                        <a href="shariah-advisory.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Shariah Advisory
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-0 mt-2 w-64 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Islamic
+                                    Finance Structuring</a>
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Halal
+                                    Auditing</a>
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Arbitration
+                                    & Inheritance</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="modern-issues.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Modern
+                        Issues</a>
+
+                    <!-- Daily Deen Dropdown -->
+                    <div class="relative group">
+                        <a href="daily-deen.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Daily Deen
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-0 mt-2 w-48 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Prayer
+                                    Times</a>
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Qibla
+                                    Direction</a>
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Hijri
+                                    Calendar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="the-scholar.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">The
+                        Scholar</a>
+                </nav>
+
+                <!-- Action Button -->
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="contact.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors">Contact</a>
+                    <a href="#"
+                        class="px-5 py-2 border border-gold text-gold hover:bg-gold hover:text-charcoal transition-colors duration-300 text-sm tracking-wide font-medium">
+                        LMS Login
+                    </a>
+                </div>
+
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Nav (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-charcoal border-t border-gray-800">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-gold font-medium">Home</a>
+                <a href="courses.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Courses</a>
+                <a href="shariah-advisory.html"
+                    class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Shariah Advisory</a>
+                <a href="modern-issues.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Modern
+                    Issues</a>
+                <a href="daily-deen.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Daily
+                    Deen</a>
+                <a href="the-scholar.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">The
+                    Scholar</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <main class="relative h-screen w-full overflow-hidden flex items-center justify-center">
+        <!-- Background Video Placeholder / Fallback Image -->
+        <!-- Since we don't have a local video file, I'll use a high-end unsplash video or a highly styled CSS fallback.
+             For a true luxury feel when offline, users can replace this src with their actual library video. -->
+        <video class="bg-video" autoplay loop muted playsinline>
+            <!-- A placeholder elegant video from a high-quality source -->
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-old-books-in-a-library-42933-large.mp4"
+                type="video/mp4">
+        </video>
+
+        <div class="video-overlay"></div>
+
+        <!-- Hero Content -->
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center mt-12">
+            <h3 class="text-gold tracking-[0.4em] uppercase text-sm md:text-base mb-6 animate-pulse">
+                Preserving the Sacred Tradition
+            </h3>
+            <h1
+                class="font-serif text-5xl md:text-7xl lg:text-8xl text-white font-bold mb-8 leading-tight drop-shadow-2xl">
+                Mastering the <br /><span class="text-gold italic font-normal">Divine</span> Law
+            </h1>
+            <p class="text-gray-300 text-lg md:text-xl max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                An ultra-luxury enclave for deep Islamic scholarship, profound Tarbiyah, and expert Shariah consultancy
+                under the guidance of leading specialists.
+            </p>
+
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-6">
+                <a href="courses.html"
+                    class="px-8 py-4 bg-gold text-charcoal font-medium tracking-widest text-sm hover:bg-gold-light transition-all duration-300 shadow-[0_0_20px_rgba(197,160,89,0.3)] w-full sm:w-auto">
+                    EXPLORE COURSES
+                </a>
+                <a href="shariah-advisory.html"
+                    class="px-8 py-4 border border-gold text-gold font-medium tracking-widest text-sm hover:bg-gold hover:text-charcoal transition-all duration-300 w-full sm:w-auto bg-black bg-opacity-20 backdrop-blur-sm">
+                    SHARIAH CONSULTANCY
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Brief Introduction Section -->
+    <section class="py-24 bg-charcoal text-center px-4 animate-on-scroll fade-in">
+        <div class="max-w-3xl mx-auto">
+            <div class="w-16 h-1 bg-gold mx-auto mb-8"></div>
+            <h2 class="font-serif text-3xl md:text-4xl text-white mb-6">A Legacy of Light</h2>
+            <p class="text-gray-400 leading-relaxed font-light text-lg">
+                At Al Baseer Global, we bridge the classical sciences of Islam with contemporary demands. Whether you
+                seek to memorize the Quran, understand the intricacies of Fiqh, or require corporate Shariah compliance,
+                our global platform connects you directly with mastery.
+            </p>
+        </div>
+    </section>
+
+    <!-- 1. Courses Showcase Section -->
+    <section class="py-24 bg-[#0A0A0A] px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16 animate-on-scroll slide-up">
+                <h2 class="font-serif text-4xl text-white mb-4">Academic Offerings</h2>
+                <div class="w-16 h-1 bg-gold mx-auto"></div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Course Card 1 -->
+                <div
+                    class="bg-charcoal border border-gray-800 hover:border-gold transition-all duration-500 group overflow-hidden animate-on-scroll slide-up">
+                    <div class="h-48 overflow-hidden bg-[#1A1A1A] relative">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-[#1c1a17] to-charcoal opacity-50 group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <span
+                                class="font-serif text-2xl text-gold opacity-30 tracking-widest uppercase">Nazra</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-white mb-3">Nazra & Hifz</h3>
+                        <p class="text-gray-400 font-light text-sm mb-6">Mastery of Tajweed and complete memorization of
+                            the Quran.</p>
+                        <a href="courses.html"
+                            class="inline-block text-gold text-sm tracking-widest border-b border-transparent hover:border-gold transition-colors pb-1 uppercase">Explore
+                            Course</a>
+                    </div>
+                </div>
+                <!-- Course Card 2 -->
+                <div class="bg-charcoal border border-gray-800 hover:border-gold transition-all duration-500 group overflow-hidden animate-on-scroll slide-up"
+                    style="transition-delay: 100ms;">
+                    <div class="h-48 overflow-hidden bg-[#1A1A1A] relative">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-[#1c1a17] to-charcoal opacity-50 group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <span class="font-serif text-2xl text-gold opacity-30 tracking-widest uppercase">Fiqh</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-white mb-3">Fiqh Masterclass</h3>
+                        <p class="text-gray-400 font-light text-sm mb-6">In-depth study of Islamic jurisprudence and
+                            classical texts.</p>
+                        <a href="courses.html"
+                            class="inline-block text-gold text-sm tracking-widest border-b border-transparent hover:border-gold transition-colors pb-1 uppercase">Explore
+                            Course</a>
+                    </div>
+                </div>
+                <!-- Course Card 3 -->
+                <div class="bg-charcoal border border-gray-800 hover:border-gold transition-all duration-500 group overflow-hidden animate-on-scroll slide-up"
+                    style="transition-delay: 200ms;">
+                    <div class="h-48 overflow-hidden bg-[#1A1A1A] relative">
+                        <div
+                            class="absolute inset-0 bg-gradient-to-br from-[#1c1a17] to-charcoal opacity-50 group-hover:scale-105 transition-transform duration-700">
+                        </div>
+                        <div class="absolute inset-0 flex items-center justify-center">
+                            <span
+                                class="font-serif text-2xl text-gold opacity-30 tracking-widest uppercase">Hadith</span>
+                        </div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="font-serif text-2xl text-white mb-3">Hadith Intensive</h3>
+                        <p class="text-gray-400 font-light text-sm mb-6">Comprehensive analysis of Prophetic traditions
+                            and sciences.</p>
+                        <a href="courses.html"
+                            class="inline-block text-gold text-sm tracking-widest border-b border-transparent hover:border-gold transition-colors pb-1 uppercase">Explore
+                            Course</a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-12 animate-on-scroll fade-in">
+                <a href="courses.html"
+                    class="px-8 py-3 border border-gray-700 text-gray-300 font-medium tracking-widest text-xs hover:border-gold hover:text-gold transition-all duration-300">VIEW
+                    ALL COURSES</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Shariah Advisory Services Section -->
+    <section class="py-24 bg-charcoal px-4 relative overflow-hidden">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-12 lg:gap-8">
+                <div class="lg:col-span-1 animate-on-scroll slide-up">
+                    <h2 class="font-serif text-4xl text-white mb-4">Shariah<br /><span
+                            class="text-gold italic">Advisory</span></h2>
+                    <div class="w-12 h-1 bg-gold mb-6"></div>
+                    <p class="text-gray-400 font-light text-sm leading-relaxed mb-8">Corporate consultancy for elite
+                        institutions, ensuring rigorous compliance with Islamic principles in modern finance and
+                        structuring.</p>
+                    <a href="shariah-advisory.html"
+                        class="inline-flex items-center gap-2 text-gold text-xs tracking-widest uppercase group transition-all hover:text-white">
+                        Access Services
+                        <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none"
+                            stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17 8l4 4m0 0l-4 4m4-4H3"></path>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="lg:col-span-3 grid grid-cols-1 sm:grid-cols-3 gap-6">
+                    <!-- Block 1 -->
+                    <div class="bg-[#1A1A1A] p-8 border border-gray-800 hover:border-gold hover:-translate-y-2 transition-all duration-500 animate-on-scroll slide-up"
+                        style="transition-delay: 100ms;">
+                        <div class="w-12 h-12 mb-6 text-gold">
+                            <svg fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                            </svg>
+                        </div>
+                        <h4 class="font-serif text-xl text-white mb-3">Shariah Audit</h4>
+                        <p class="text-gray-500 font-light text-sm">Comprehensive auditing of operations to ensure
+                            absolute adherence to Fiqhi guidelines.</p>
+                    </div>
+                    <!-- Block 2 -->
+                    <div class="bg-[#1A1A1A] p-8 border border-gray-800 hover:border-gold hover:-translate-y-2 transition-all duration-500 animate-on-scroll slide-up"
+                        style="transition-delay: 200ms;">
+                        <div class="w-12 h-12 mb-6 text-gold">
+                            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4 class="font-serif text-xl text-white mb-3">Finance Structuring</h4>
+                        <p class="text-gray-500 font-light text-sm">Designing Halal financial products and restructuring
+                            non-compliant investments.</p>
+                    </div>
+                    <!-- Block 3 -->
+                    <div class="bg-[#1A1A1A] p-8 border border-gray-800 hover:border-gold hover:-translate-y-2 transition-all duration-500 animate-on-scroll slide-up"
+                        style="transition-delay: 300ms;">
+                        <div class="w-12 h-12 mb-6 text-gold">
+                            <svg fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M12 21v-8.25M15.75 21v-8.25M8.25 21v-8.25M3 9l9-6 9 6m-1.5 12V10.332A48.36 48.36 0 0012 9.75c-2.551 0-5.056.2-7.5.582V21M3 21h18M12 6.75h.008v.008H12V6.75z">
+                                </path>
+                            </svg>
+                        </div>
+                        <h4 class="font-serif text-xl text-white mb-3">Arbitration</h4>
+                        <p class="text-gray-500 font-light text-sm">Binding Islamic arbitration for dispute resolution
+                            and inheritance distribution.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Fatwa Center CTA Section -->
+    <section class="py-32 bg-[#050505] relative overflow-hidden animate-on-scroll scale-in">
+        <div
+            class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-gold/5 rounded-full filter blur-[100px] pointer-events-none">
+        </div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <span class="text-gold tracking-[0.4em] uppercase text-xs font-bold mb-4 block">Darul Ifta</span>
+            <h2 class="font-serif text-5xl md:text-6xl text-white mb-8">Seek Divine Guidance</h2>
+            <p class="text-gray-400 font-light text-lg mb-10 max-w-2xl mx-auto">
+                Navigate the complexities of modern life with authentic, researched Fatawa directly from Principal
+                Ikram-ul-Haq and his collegiate board.
+            </p>
+            <a href="contact.html"
+                class="inline-block px-10 py-5 bg-gold text-charcoal font-bold tracking-widest text-sm hover:bg-white transition-all shadow-xl">
+                ASK A FATWA
+            </a>
+        </div>
+    </section>
+
+    <!-- 4. Content Hub Section (Modern Issues & Ilmi Nishat) -->
+    <section class="py-24 bg-charcoal px-4">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16 animate-on-scroll fade-in">
+                <div>
+                    <h2 class="font-serif text-4xl text-white mb-4">Content Hub</h2>
+                    <div class="w-16 h-1 bg-gold"></div>
+                </div>
+                <a href="modern-issues.html"
+                    class="text-gold tracking-widest text-xs uppercase hover:text-white transition-colors mt-6 md:mt-0 pb-1 border-b border-gold hover:border-white">View
+                    All Publications</a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Modern Issues Article -->
+                <a href="modern-issues.html" class="block group animate-on-scroll slide-up">
+                    <div class="relative h-80 overflow-hidden bg-[#1A1A1A] border border-gray-800">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-10">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 w-full p-8 z-20 transform md:translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-gold text-xs uppercase tracking-widest font-bold mb-3 block">Modern
+                                Issues</span>
+                            <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-gold transition-colors">
+                                Ethics of Artificial Intelligence</h3>
+                            <p
+                                class="text-gray-300 font-light text-sm line-clamp-2 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                                A comprehensive Fiqhi perspective on the boundaries, ownership, and moral implications
+                                of deploying autonomous AI systems in the corporate sphere.</p>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Ilmi Nishat Article -->
+                <a href="the-scholar.html" class="block group animate-on-scroll slide-up"
+                    style="transition-delay: 150ms;">
+                    <div class="relative h-80 overflow-hidden bg-[#0A0A0A] border border-gray-800">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent z-10">
+                        </div>
+                        <div
+                            class="absolute bottom-0 left-0 w-full p-8 z-20 transform md:translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                            <span class="text-gray-400 text-xs uppercase tracking-widest font-bold mb-3 block">Ilmi
+                                Nishat (Academic Session)</span>
+                            <h3 class="font-serif text-3xl text-white mb-2 group-hover:text-gold transition-colors">
+                                Principles of Maqasid al-Shariah</h3>
+                            <p
+                                class="text-gray-300 font-light text-sm line-clamp-2 md:opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                                Extracts from the recent masterclass covering the foundational objectives of Islamic law
+                                and their application in contemporary legislative reform.</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Daily Deen Preview Section -->
+    <section class="py-24 bg-[#0A0A0A] px-4 border-t border-gray-900 animate-on-scroll fade-in">
+        <div class="max-w-5xl mx-auto text-center">
+            <h2 class="font-serif text-4xl text-white mb-4 block">Daily Deen Preview</h2>
+            <div class="w-16 h-1 bg-gold mx-auto mb-10"></div>
+
+            <div class="bg-[#1A1A1A] border border-gray-800 p-8 shadow-2xl relative overflow-hidden text-left">
+                <!-- Subtle design element -->
+                <div class="absolute -top-24 -right-24 w-64 h-64 border border-gold/10 rounded-full opacity-50"></div>
+
+                <div
+                    class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-6 relative z-10 border-b border-gray-800 pb-8">
+                    <div>
+                        <div id="home-date-display" class="text-gold tracking-widest uppercase text-xs font-bold mb-2">
+                            Loading Date...</div>
+                        <div id="home-hijri-display" class="text-white font-serif text-2xl md:text-3xl">Detecting
+                            Islamic Date...</div>
+                    </div>
+                    <div
+                        class="md:text-right border-l md:border-l-0 border-t md:border-t-0 border-gray-800 pt-6 md:pt-0 pl-6 md:pl-0">
+                        <div class="text-gray-500 tracking-widest uppercase text-xs font-bold mb-2">Qibla Direction
+                        </div>
+                        <div id="home-qibla-degree" class="text-white font-serif text-3xl">--°</div>
+                    </div>
+                </div>
+
+                <div id="home-loading-spinner" class="py-12 flex justify-center w-full">
+                    <div class="w-8 h-8 border-2 border-gold border-t-transparent rounded-full animate-spin"></div>
+                </div>
+
+                <div id="home-error-message" class="hidden text-center py-6 text-red-400 text-sm">
+                    Location access required for live prayer times. Please enable it or visit the full Daily Deen page.
+                </div>
+
+                <div id="home-prayer-times-grid"
+                    class="grid grid-cols-2 md:grid-cols-6 gap-4 hidden relative z-10 transition-opacity duration-500">
+                    <div
+                        class="bg-[#222] p-4 md:p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-[0.65rem] mb-2">Fajr</p>
+                        <p id="home-time-fajr" class="font-serif text-xl md:text-2xl text-white">--:--</p>
+                    </div>
+                    <div
+                        class="bg-[#222] p-4 md:p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-[0.65rem] mb-2">Dhuhr</p>
+                        <p id="home-time-dhuhr" class="font-serif text-xl md:text-2xl text-white">--:--</p>
+                    </div>
+                    <div
+                        class="bg-[#222] p-4 md:p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-[0.65rem] mb-2">Asr</p>
+                        <p id="home-time-asr" class="font-serif text-xl md:text-2xl text-white">--:--</p>
+                    </div>
+                    <div
+                        class="bg-[#222] p-4 md:p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-[0.65rem] mb-2">Maghrib</p>
+                        <p id="home-time-maghrib" class="font-serif text-xl md:text-2xl text-white">--:--</p>
+                    </div>
+                    <div
+                        class="bg-[#222] p-4 md:p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-[0.65rem] mb-2">Isha</p>
+                        <p id="home-time-isha" class="font-serif text-xl md:text-2xl text-white">--:--</p>
+                    </div>
+                    <div
+                        class="bg-[#222] p-4 md:p-6 flex flex-col justify-center items-center group cursor-pointer border border-transparent overflow-hidden relative">
+                        <div
+                            class="absolute inset-0 bg-gold transform translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                        </div>
+                        <a href="daily-deen.html"
+                            class="w-full h-full flex flex-col justify-center items-center z-10 absolute inset-0">
+                            <span
+                                class="text-gold uppercase tracking-widest text-xs font-bold group-hover:text-charcoal transition-colors">All
+                                Tools</span>
+                            <svg class="w-5 h-5 text-gold mt-2 group-hover:text-charcoal transition-colors transform group-hover:translate-x-1 duration-300"
+                                fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Start -->
+    <footer class="bg-charcoal pt-24 pb-12 border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <span class="font-serif text-2xl font-bold tracking-widest text-white leading-none block mb-2">AL
+                BASEER</span>
+            <span class="text-[0.6rem] tracking-[0.3em] text-gold uppercase mb-8 block">Global Academy</span>
+            <p class="text-gray-500 font-light text-xs tracking-widest uppercase mb-4">A Legacy of Knowledge &
+                Leadership</p>
+            <p class="text-gray-600 font-light text-xs tracking-widest uppercase">© 2026 Al Baseer Global. All Rights
+                Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+
+</html>

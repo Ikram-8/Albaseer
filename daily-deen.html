@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Deen | Al Baseer Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { DEFAULT: '#C5A059', light: '#D4B982', dark: '#9E7E42' },
+                        charcoal: '#121212',
+                        navy: '#0A1128'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="antialiased bg-charcoal text-gray-100 flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header id="main-header" class="fixed w-full top-0 z-40 glass transition-all duration-300 shadow-lg"
+        style="background-color: rgba(18, 18, 18, 0.95);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div
+                            class="w-10 h-10 border-2 border-gold flex items-center justify-center transform group-hover:rotate-45 transition-transform duration-500">
+                            <div class="w-5 h-5 bg-gold transform rotate-45"></div>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-serif text-2xl font-bold tracking-widest text-white leading-none">AL
+                                BASEER</span>
+                            <span class="text-[0.6rem] tracking-[0.3em] text-gold uppercase mt-1">Global Academy</span>
+                        </div>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Home</a>
+
+                    <!-- Courses Dropdown -->
+                    <div class="relative group">
+                        <a href="courses.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Courses
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <!-- Dropdown Menu -->
+                        <div
+                            class="absolute left-0 mt-2 w-56 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Nazra
+                                    & Hifz</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Tafseer</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Hadith</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Seerat</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Fiqh
+                                    Masterclass</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shariah Advisory Dropdown -->
+                    <div class="relative group">
+                        <a href="shariah-advisory.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Shariah Advisory
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-0 mt-2 w-64 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Islamic
+                                    Finance Structuring</a>
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Halal
+                                    Auditing</a>
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Arbitration
+                                    & Inheritance</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="modern-issues.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Modern
+                        Issues</a>
+
+                    <!-- Daily Deen Dropdown -->
+                    <div class="relative group">
+                        <a href="daily-deen.html"
+                            class="flex items-center gap-1 text-gold text-sm font-medium tracking-wide border-b border-gold pb-1 py-1">
+                            Daily Deen
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-0 mt-2 w-48 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Prayer
+                                    Times</a>
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Qibla
+                                    Direction</a>
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Hijri
+                                    Calendar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="the-scholar.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">The
+                        Scholar</a>
+                </nav>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="contact.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors">Contact</a>
+                    <a href="#"
+                        class="px-5 py-2 border border-gold text-gold hover:bg-gold hover:text-charcoal transition-colors duration-300 text-sm tracking-wide font-medium">LMS
+                        Login</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden bg-charcoal border-t border-gray-800">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Home</a>
+                <a href="courses.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Courses</a>
+                <a href="shariah-advisory.html"
+                    class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Shariah Advisory</a>
+                <a href="modern-issues.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Modern
+                    Issues</a>
+                <a href="daily-deen.html" class="block px-3 py-2 text-gold font-medium">Daily Deen</a>
+                <a href="the-scholar.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">The
+                    Scholar</a>
+                <a href="contact.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-32 pb-16 px-4">
+        <div class="max-w-4xl mx-auto">
+
+            <div class="text-center mb-12">
+                <h1 class="font-serif text-4xl md:text-5xl text-white mb-4">Daily Deen</h1>
+                <p class="text-gray-400 font-light text-lg">Your spiritual compass for the day.</p>
+                <div id="date-display" class="mt-6 text-gold tracking-widest uppercase text-sm font-medium">
+                    Loading Date...
+                </div>
+                <div id="hijri-display" class="mt-2 text-gray-300 font-serif text-xl">
+                    Loading Hijri Date...
+                </div>
+            </div>
+
+            <div class="bg-[#1A1A1A] border border-gray-800 p-8 md:p-12 shadow-2xl rounded-sm">
+
+                <div
+                    class="flex flex-col md:flex-row justify-between items-center mb-10 pb-6 border-b border-gray-800 gap-6">
+                    <div class="text-center md:text-left">
+                        <h2 class="text-white font-serif text-2xl mb-2">Prayer Times</h2>
+                        <p id="location-display"
+                            class="text-gray-500 text-sm font-light flex items-center justify-center md:justify-start gap-2">
+                            <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                                </path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                                    d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                            Detecting Location...
+                        </p>
+                    </div>
+                    <button onclick="requestLocation()"
+                        class="px-6 py-2 border border-gold text-gold hover:bg-gold hover:text-charcoal transition-colors text-xs tracking-widest">
+                        UPDATE LOCATION
+                    </button>
+                </div>
+
+                <div id="loading-spinner" class="py-12 flex justify-center">
+                    <div class="w-8 h-8 border-2 border-gold border-t-transparent rounded-full animate-spin"></div>
+                </div>
+
+                <div id="prayer-times-grid" class="grid grid-cols-2 md:grid-cols-3 gap-6 hidden">
+                    <!-- Fajr -->
+                    <div
+                        class="bg-[#222] p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-xs mb-2">Fajr</p>
+                        <p id="time-fajr" class="font-serif text-2xl text-white">--:--</p>
+                    </div>
+                    <!-- Sunrise -->
+                    <div
+                        class="bg-[#222] p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-xs mb-2">Sunrise</p>
+                        <p id="time-sunrise" class="font-serif text-2xl text-white">--:--</p>
+                    </div>
+                    <!-- Dhuhr -->
+                    <div
+                        class="bg-[#222] p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-xs mb-2">Dhuhr</p>
+                        <p id="time-dhuhr" class="font-serif text-2xl text-white">--:--</p>
+                    </div>
+                    <!-- Asr -->
+                    <div
+                        class="bg-[#222] p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-xs mb-2">Asr</p>
+                        <p id="time-asr" class="font-serif text-2xl text-white">--:--</p>
+                    </div>
+                    <!-- Maghrib -->
+                    <div
+                        class="bg-[#222] p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-xs mb-2">Maghrib</p>
+                        <p id="time-maghrib" class="font-serif text-2xl text-white">--:--</p>
+                    </div>
+                    <!-- Isha -->
+                    <div
+                        class="bg-[#222] p-6 text-center hover:border-gold border border-transparent transition-colors">
+                        <p class="text-gray-400 uppercase tracking-widest text-xs mb-2">Isha</p>
+                        <p id="time-isha" class="font-serif text-2xl text-white">--:--</p>
+                    </div>
+                </div>
+
+                <!-- Error Message -->
+                <div id="error-message" class="hidden text-center py-6 text-red-400 text-sm">
+                    Unable to fetch prayer times. Please ensure location services are enabled.
+                </div>
+            </div>
+
+            <!-- Qibla Direction Visual Element -->
+            <div
+                class="mt-12 bg-[#1A1A1A] border border-gray-800 p-8 shadow-2xl flex flex-col md:flex-row items-center gap-8 justify-between">
+                <div>
+                    <h2 class="text-white font-serif text-2xl mb-2">Qibla Direction</h2>
+                    <p class="text-gray-400 font-light text-sm max-w-sm">
+                        For precise Qibla direction, please use a dedicated mobile compass application. Based on your
+                        detected location, the direction is approximately:
+                    </p>
+                    <p id="qibla-degree" class="text-gold font-serif text-3xl mt-4">--°</p>
+                </div>
+                <div class="w-32 h-32 rounded-full border border-gold/30 flex items-center justify-center relative">
+                    <div class="absolute inset-2 rounded-full border border-gray-700"></div>
+                    <svg id="compass-needle" class="w-16 h-16 text-gold transform transition-transform duration-1000"
+                        fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                    </svg>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Setup current date displays
+        const dateOptions = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+        document.getElementById('date-display').innerText = new Date().toLocaleDateString('en-US', dateOptions);
+
+        function requestLocation() {
+            document.getElementById('loading-spinner').classList.remove('hidden');
+            document.getElementById('prayer-times-grid').classList.add('hidden');
+            document.getElementById('error-message').classList.add('hidden');
+
+            if (navigator.geolocation) {
+                navigator.geolocation.getCurrentPosition(fetchPrayerTimes, showError);
+            } else {
+                showError({ message: "Geolocation is not supported by this browser." });
+            }
+        }
+
+        async function fetchPrayerTimes(position) {
+            const lat = position.coords.latitude;
+            const lon = position.coords.longitude;
+
+            // Reverse geocoding simulated display (Ideally we'd hit another API for city name, but coordinates for now)
+            document.getElementById('location-display').innerHTML = `
+                <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                Lat: ${lat.toFixed(2)}, Lon: ${lon.toFixed(2)}
+            `;
+
+            try {
+                // Fetch prayer times calling Aladhan API
+                const dateObj = new Date();
+                const year = dateObj.getFullYear();
+                const month = dateObj.getMonth() + 1;
+                const response = await fetch(`https://api.aladhan.com/v1/timings/${Math.floor(Date.now() / 1000)}?latitude=${lat}&longitude=${lon}&method=2`);
+                const data = await response.json();
+
+                if (data.code === 200) {
+                    const timings = data.data.timings;
+
+                    // Formatting to 12h AM/PM
+                    const formatTime = (timeStr) => {
+                        let [h, m] = timeStr.split(':');
+                        let isPM = parseInt(h) >= 12;
+                        let hours = (parseInt(h) % 12) || 12;
+                        return `${hours}:${m} ${isPM ? 'PM' : 'AM'}`;
+                    }
+
+                    document.getElementById('time-fajr').innerText = formatTime(timings.Fajr);
+                    document.getElementById('time-sunrise').innerText = formatTime(timings.Sunrise);
+                    document.getElementById('time-dhuhr').innerText = formatTime(timings.Dhuhr);
+                    document.getElementById('time-asr').innerText = formatTime(timings.Asr);
+                    document.getElementById('time-maghrib').innerText = formatTime(timings.Maghrib);
+                    document.getElementById('time-isha').innerText = formatTime(timings.Isha);
+
+                    // Update Hijri Date
+                    const hijri = data.data.date.hijri;
+                    document.getElementById('hijri-display').innerText = `${hijri.day} ${hijri.month.en} ${hijri.year} AH`;
+
+                    // Simple Qibla Calculation representation (API provides direction in some endpoints, but we'll mock the styling here to point generally)
+                    const qiblaRes = await fetch(`https://api.aladhan.com/v1/qibla/${lat}/${lon}`);
+                    const qiblaData = await qiblaRes.json();
+                    if (qiblaData.code === 200) {
+                        const deg = qiblaData.data.direction;
+                        document.getElementById('qibla-degree').innerText = `${deg.toFixed(1)}° from North`;
+                        document.getElementById('compass-needle').style.transform = `rotate(${deg}deg)`;
+                    }
+
+                    document.getElementById('loading-spinner').classList.add('hidden');
+                    document.getElementById('prayer-times-grid').classList.remove('hidden');
+                } else {
+                    throw new Error("API returned failure code");
+                }
+            } catch (err) {
+                showError(err);
+            }
+        }
+
+        function showError(error) {
+            document.getElementById('loading-spinner').classList.add('hidden');
+            document.getElementById('error-message').classList.remove('hidden');
+            console.error("Error fetching location/prayer times:", error);
+        }
+
+        // Auto request on load
+        requestLocation();
+    </script>
+</body>
+
+</html>

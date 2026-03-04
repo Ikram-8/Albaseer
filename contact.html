@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Al Baseer Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { DEFAULT: '#C5A059', light: '#D4B982', dark: '#9E7E42' },
+                        charcoal: '#121212',
+                        navy: '#0A1128'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="antialiased bg-charcoal text-gray-100 flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header id="main-header" class="fixed w-full top-0 z-40 glass transition-all duration-300 shadow-lg"
+        style="background-color: rgba(18, 18, 18, 0.95);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div
+                            class="w-10 h-10 border-2 border-gold flex items-center justify-center transform group-hover:rotate-45 transition-transform duration-500">
+                            <div class="w-5 h-5 bg-gold transform rotate-45"></div>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-serif text-2xl font-bold tracking-widest text-white leading-none">AL
+                                BASEER</span>
+                            <span class="text-[0.6rem] tracking-[0.3em] text-gold uppercase mt-1">Global Academy</span>
+                        </div>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Home</a>
+
+                    <!-- Courses Dropdown -->
+                    <div class="relative group">
+                        <a href="courses.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Courses
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <!-- Dropdown Menu -->
+                        <div
+                            class="absolute left-0 mt-2 w-56 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Nazra
+                                    & Hifz</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Tafseer</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Hadith</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Seerat</a>
+                                <a href="courses.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Fiqh
+                                    Masterclass</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shariah Advisory Dropdown -->
+                    <div class="relative group">
+                        <a href="shariah-advisory.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Shariah Advisory
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-0 mt-2 w-64 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Islamic
+                                    Finance Structuring</a>
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Halal
+                                    Auditing</a>
+                                <a href="shariah-advisory.html#services"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Arbitration
+                                    & Inheritance</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="modern-issues.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Modern
+                        Issues</a>
+
+                    <!-- Daily Deen Dropdown -->
+                    <div class="relative group">
+                        <a href="daily-deen.html"
+                            class="flex items-center gap-1 text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">
+                            Daily Deen
+                            <svg class="w-4 h-4 transition-transform group-hover:rotate-180" fill="none"
+                                stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 9l-7 7-7-7"></path>
+                            </svg>
+                        </a>
+                        <div
+                            class="absolute left-0 mt-2 w-48 rounded-sm shadow-2xl bg-charcoal ring-1 ring-gold/30 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 transform origin-top-left -translate-y-2 group-hover:translate-y-0 z-50">
+                            <div class="py-2 px-1">
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Prayer
+                                    Times</a>
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Qibla
+                                    Direction</a>
+                                <a href="daily-deen.html"
+                                    class="block px-4 py-2 text-sm text-gray-300 hover:bg-[#1A1A1A] hover:text-gold transition-colors">Hijri
+                                    Calendar</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="the-scholar.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">The
+                        Scholar</a>
+                </nav>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="contact.html"
+                        class="text-gold text-sm font-medium tracking-wide border-b border-gold pb-1">Contact</a>
+                    <a href="#"
+                        class="px-5 py-2 border border-gold text-gold hover:bg-gold hover:text-charcoal transition-colors duration-300 text-sm tracking-wide font-medium">LMS
+                        Login</a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="hidden bg-charcoal border-t border-gray-800">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Home</a>
+                <a href="courses.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Courses</a>
+                <a href="shariah-advisory.html"
+                    class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Shariah Advisory</a>
+                <a href="modern-issues.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Modern
+                    Issues</a>
+                <a href="daily-deen.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">Daily
+                    Deen</a>
+                <a href="the-scholar.html" class="block px-3 py-2 text-gray-300 hover:text-white font-medium">The
+                    Scholar</a>
+                <a href="contact.html" class="block px-3 py-2 text-gold font-medium">Contact</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow pt-32 pb-16 px-4 bg-[#0A0A0A]">
+        <div class="max-w-5xl mx-auto">
+
+            <div class="text-center mb-16">
+                <h1 class="font-serif text-5xl md:text-6xl text-white mb-6">Reach Out</h1>
+                <div class="w-16 h-1 bg-gold mx-auto mb-8"></div>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto font-light">
+                    Whether you seek academic enrollment or highly specialized Shariah consultancy, our offices are
+                    ready to assist you.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12 bg-[#1A1A1A] border border-gray-800 p-8 md:p-12">
+                <!-- Contact Details -->
+                <div class="space-y-10">
+                    <div>
+                        <h3 class="text-gold uppercase tracking-widest text-xs font-bold mb-3">General Inquiries &
+                            Admissions</h3>
+                        <p class="text-white font-serif text-xl mb-1">info@albaseerglobal.com</p>
+                    </div>
+                    <div>
+                        <h3 class="text-gold uppercase tracking-widest text-xs font-bold mb-3">Shariah Consultancy
+                            Direct</h3>
+                        <p class="text-white font-serif text-xl mb-1">consultancy@albaseerglobal.com</p>
+                        <p class="text-gray-500 font-light text-sm">For corporate clients and Fatawa requests.</p>
+                    </div>
+                    <div>
+                        <h3 class="text-gold uppercase tracking-widest text-xs font-bold mb-3">Global Support Line</h3>
+                        <p class="text-white font-serif text-xl mb-1">+92 (300) 123-4567</p>
+                        <p class="text-gray-500 font-light text-sm">Mon-Fri, 9:00 AM - 5:00 PM (PKT)</p>
+                    </div>
+
+                    <div class="pt-8 border-t border-gray-800 flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 border border-gold flex justify-center items-center text-gold hover:bg-gold hover:text-charcoal transition-colors">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 border border-gold flex justify-center items-center text-gold hover:bg-gold hover:text-charcoal transition-colors">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+                            </svg>
+                        </a>
+                        <a href="#"
+                            class="w-10 h-10 border border-gold flex justify-center items-center text-gold hover:bg-gold hover:text-charcoal transition-colors">
+                            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div>
+                    <form id="contact-form" class="space-y-6">
+                        <div>
+                            <input type="text" required placeholder="Your Name"
+                                class="w-full bg-[#2A2A2A] border border-gray-700 focus:border-gold focus:ring-1 focus:ring-gold text-white px-4 py-3 outline-none transition-colors duration-300 placeholder-gray-500">
+                        </div>
+                        <div>
+                            <input type="email" required placeholder="Email Address"
+                                class="w-full bg-[#2A2A2A] border border-gray-700 focus:border-gold focus:ring-1 focus:ring-gold text-white px-4 py-3 outline-none transition-colors duration-300 placeholder-gray-500">
+                        </div>
+                        <div>
+                            <select
+                                class="w-full bg-[#2A2A2A] border border-gray-700 focus:border-gold focus:ring-1 focus:ring-gold text-white px-4 py-3 outline-none transition-colors duration-300">
+                                <option value="" disabled selected>Nature of Inquiry</option>
+                                <option>Course Registration info</option>
+                                <option>Shariah Consultancy</option>
+                                <option>Media / Interview Request</option>
+                                <option>General Information</option>
+                            </select>
+                        </div>
+                        <div>
+                            <textarea rows="5" required placeholder="Your Message"
+                                class="w-full bg-[#2A2A2A] border border-gray-700 focus:border-gold focus:ring-1 focus:ring-gold text-white px-4 py-3 outline-none transition-colors duration-300 placeholder-gray-500"></textarea>
+                        </div>
+                        <button type="submit"
+                            class="w-full py-4 bg-gold text-charcoal font-bold tracking-widest hover:bg-white transition-colors duration-300">
+                            SEND MESSAGE
+                        </button>
+                    </form>
+
+                    <!-- Form Success Message -->
+                    <div id="contact-success"
+                        class="hidden mt-6 text-center border border-green-500 p-4 bg-green-500/10">
+                        <p class="text-green-400 font-medium tracking-wide">Thank you. Your message has been sent
+                            directly to our administrative office.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            this.querySelector('button[type="submit"]').textContent = 'SENDING...';
+
+            setTimeout(() => {
+                this.classList.add('hidden');
+                document.getElementById('contact-success').classList.remove('hidden');
+            }, 800);
+        });
+    </script>
+</body>
+
+</html>

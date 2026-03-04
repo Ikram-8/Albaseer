@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Al Baseer Global</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: { DEFAULT: '#C5A059', light: '#D4B982', dark: '#9E7E42' },
+                        charcoal: '#121212',
+                        navy: '#0A1128',
+                        emerald: { DEFAULT: '#064e3b', dark: '#022c22', light: '#047857' }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="antialiased bg-charcoal text-gray-100">
+
+    <!-- Header -->
+    <header id="main-header" class="fixed w-full top-0 z-50 glass transition-all duration-300 shadow-lg"
+        style="background-color: rgba(18, 18, 18, 0.95);">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="flex items-center gap-3 group">
+                        <div
+                            class="w-10 h-10 border-2 border-gold flex items-center justify-center transform group-hover:rotate-45 transition-transform duration-500">
+                            <div class="w-5 h-5 bg-gold transform rotate-45"></div>
+                        </div>
+                        <div class="flex flex-col">
+                            <span class="font-serif text-2xl font-bold tracking-widest text-white leading-none">AL
+                                BASEER</span>
+                            <span class="text-[0.6rem] tracking-[0.3em] text-gold uppercase mt-1">Global Academy</span>
+                        </div>
+                    </a>
+                </div>
+
+                <nav class="hidden md:flex space-x-8">
+                    <a href="index.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Home</a>
+                    <a href="courses.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Courses</a>
+                    <a href="shariah-advisory.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Shariah
+                        Advisory</a>
+                    <a href="about.html"
+                        class="text-gold text-sm font-medium tracking-wide border-b border-gold pb-1 py-1">About Us</a>
+                    <a href="welfare.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Welfare</a>
+                    <a href="contact.html"
+                        class="text-gray-300 hover:text-white text-sm font-medium tracking-wide transition-colors py-1">Contact</a>
+                </nav>
+
+                <div class="hidden md:flex items-center space-x-4">
+                    <a href="#"
+                        class="px-5 py-2 border border-gold text-gold hover:bg-gold hover:text-charcoal transition-colors duration-300 text-sm tracking-wide font-medium">LMS
+                        Login</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-24 lg:pt-48 lg:pb-32 overflow-hidden bg-charcoal">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1542816417-0983c9c9ad53?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80"
+                alt="About Us Background"
+                class="w-full h-full object-cover opacity-20 filter grayscale mix-blend-overlay">
+            <div class="absolute inset-0 bg-gradient-to-r from-charcoal via-charcoal/90 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl animate-on-scroll fade-in">
+                <h3 class="text-gold tracking-[0.3em] uppercase text-sm mb-4">Our Heritage & Vision</h3>
+                <h1 class="font-serif text-5xl md:text-6xl text-white mb-6 leading-tight">Preserving Sacred Knowledge in
+                    the Modern Era.</h1>
+                <p class="text-gray-300 text-lg mb-8 font-light leading-relaxed">
+                    Al Baseer Global Academy is a premier institution dedicated to authentic Islamic scholarship,
+                    offering deeply rooted traditional learning methodologies tailored for contemporary society.
+                </p>
+                <div class="w-20 h-1 bg-gold"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Approach Section -->
+    <section class="py-24 bg-[#0A0A0A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <div class="animate-on-scroll slide-up">
+                    <img src="https://images.unsplash.com/photo-1585036156171-384164a8c675?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80"
+                        alt="Islamic Library" class="w-full rounded-sm shadow-2xl border border-gray-800">
+                </div>
+                <div class="animate-on-scroll slide-up" style="transition-delay: 200ms;">
+                    <h2 class="font-serif text-4xl text-white mb-6">Our Mission</h2>
+                    <p class="text-gray-400 font-light leading-relaxed mb-6">
+                        To cultivate a generation of insightful leaders, scholars, and professionals deeply grounded in
+                        the Qur'an and Sunnah. We aim to bridge the gap between classical Islamic disciplines and modern
+                        challenges through rigorous academic training and spiritual mentorship.
+                    </p>
+                    <h2 class="font-serif text-4xl text-white mb-6 mt-12">Our Approach</h2>
+                    <p class="text-gray-400 font-light leading-relaxed">
+                        At Al Baseer, education is more than information transfer—it is transformation. Our curriculum
+                        balances intensive memorization and textual mastery with analytical thinking, ensuring our
+                        graduates can apply divine wisdom to contemporary contexts with nuance and authority.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
